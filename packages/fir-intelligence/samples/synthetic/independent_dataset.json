@@ -1,0 +1,128 @@
+[
+  {
+    "id": "EVAL-001",
+    "synthetic": true,
+    "language": "en",
+    "text": "Road accident reported.\nFIR Number: 201/2026\nPolice Station: Sample North\nAccident Date: 21/11/2026\nAccident Time: 08:45 PM\nAccident Location: Example Highway\nVehicles Involved: Truck and Motorcycle\nInjuries: 2",
+    "expected_category": "road_accident",
+    "expected": {
+      "fir_number": "201/2026",
+      "police_station": "Sample North",
+      "accident_date": "2026-11-21",
+      "accident_time": "20:45",
+      "accident_location": "Example Highway",
+      "vehicle_types": ["truck", "motorcycle"],
+      "injuries": 2,
+      "deaths": null
+    }
+  },
+  {
+    "id": "EVAL-002",
+    "synthetic": true,
+    "language": "hi",
+    "text": "सड़क दुर्घटना की रिपोर्ट।\nएफआईआर संख्या: २०२/२०२६\nदुर्घटना की तिथि: १५/११/२०२६\nदुर्घटना स्थल: उदाहरण चौक\nशामिल वाहन: ट्रक और बस\nघायलों की संख्या: ३",
+    "expected_category": "road_accident",
+    "expected": {
+      "fir_number": "202/2026",
+      "accident_date": "2026-11-15",
+      "accident_location": "उदाहरण चौक",
+      "vehicle_types": ["truck", "bus"],
+      "injuries": 3
+    }
+  },
+  {
+    "id": "EVAL-003",
+    "synthetic": true,
+    "language": "mixed",
+    "text": "सड़क दुर्घटना रिपोर्ट।\nFIR Number: 203/2026\nAccident Location: Sample Crossing\nशामिल वाहन: कार और बस\nInjuries: 1",
+    "expected_category": "road_accident",
+    "expected": {
+      "fir_number": "203/2026",
+      "accident_location": "Sample Crossing",
+      "vehicle_types": ["car", "bus"],
+      "injuries": 1
+    }
+  },
+  {
+    "id": "EVAL-004",
+    "synthetic": true,
+    "language": "en",
+    "text": "A traffic accident happened at Example Bridge. A motorcycle collided with a bus.",
+    "expected_category": "road_accident",
+    "expected": {
+      "accident_location": "Example Bridge",
+      "vehicle_types": ["motorcycle", "bus"],
+      "victim_age": null
+    }
+  },
+  {
+    "id": "EVAL-005",
+    "synthetic": true,
+    "language": "en",
+    "text": "A complaint regarding cyber fraud was registered.",
+    "expected_category": "non_accident",
+    "expected": {
+      "accident_location": null,
+      "vehicle_types": null,
+      "injuries": null
+    }
+  },
+  {
+    "id": "EVAL-006",
+    "synthetic": true,
+    "language": "en",
+    "text": "No road accident was reported. A car was parked outside the building.",
+    "expected_category": "uncertain",
+    "expected": {
+      "accident_location": null,
+      "vehicle_types": null
+    }
+  },
+  {
+    "id": "EVAL-007",
+    "synthetic": true,
+    "language": "en",
+    "text": "Road accident reported.\nAccident Date: 31/02/2026\nAccident Time: 28:70\nVictim Age: 140",
+    "expected_category": "road_accident",
+    "expected": {
+      "accident_date": null,
+      "accident_time": null,
+      "victim_age": null
+    }
+  },
+  {
+    "id": "EVAL-008",
+    "synthetic": true,
+    "language": "en",
+    "text": "Road accident reported.\nAccident Location: Example Street\nVehicles Involved: Scooter and Bicycle\nInjuries: 1\nInjuries: 4",
+    "expected_category": "road_accident",
+    "expected": {
+      "accident_location": "Example Street",
+      "vehicle_types": ["scooter", "bicycle"],
+      "injuries": null
+    }
+  },
+  {
+    "id": "EVAL-009",
+    "synthetic": true,
+    "language": "en",
+    "text": "A road accident occurred outside Example School. A scooter was involved.",
+    "expected_category": "road_accident",
+    "expected": {
+      "accident_location": "Example School",
+      "vehicle_types": ["scooter"]
+    }
+  },
+  {
+    "id": "EVAL-010",
+    "synthetic": true,
+    "language": "en",
+    "text": "Road accident reported.\nFIR Number: 210/2026\nAccident Location: Sample Road\nLegal Sections: BNS 281",
+    "expected_category": "road_accident",
+    "expected": {
+      "fir_number": "210/2026",
+      "accident_location": "Sample Road",
+      "legal_sections": ["BNS 281"]
+    }
+  }
+]

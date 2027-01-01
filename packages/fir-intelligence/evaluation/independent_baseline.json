@@ -1,0 +1,19 @@
+﻿{
+  "total_documents": 10,
+  "classification_accuracy": 100.0,
+  "field_accuracy": 97.22,
+  "known_field_accuracy": 96.0,
+  "unknown_field_accuracy": 100.0,
+  "correct_fields": 35,
+  "total_fields": 36,
+  "failures": [
+    {
+      "sample": "EVAL-009",
+      "field": "accident_location",
+      "expected": "Example School",
+      "actual": null
+    }
+  ],
+  "dataset_type": "Independent synthetic evaluation",
+  "extraction_mode": "Offline rule-based and narrative extraction"
+}
