@@ -9,11 +9,16 @@ from .evidence import find_evidence
 LOCATION_PATTERNS = [
     r"\b(?:road accident|traffic accident|collision)"
     r"\s+(?:occurred|happened|took place)"
-    r"\s+(?:near|at|on)\s+([^.!?\n]+)",
+    r"\s+(?:in front of|outside|near|at|on|opposite|behind|beside)"
+    r"\s+([^.!?\n]+)",
 
     r"सड़क दुर्घटना\s+([^।\n]+?)\s+के पास हुई",
 
-    r"सड़क दुर्घटना\s+([^।\n]+?)\s+पर हुई"
+    r"सड़क दुर्घटना\s+([^।\n]+?)\s+पर हुई",
+
+    r"सड़क दुर्घटना\s+([^।\n]+?)\s+के सामने हुई",
+
+    r"सड़क दुर्घटना\s+([^।\n]+?)\s+के बाहर हुई"
 ]
 
 

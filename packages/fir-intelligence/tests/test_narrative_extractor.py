@@ -163,3 +163,68 @@ def test_requires_review():
 
     assert result.verified is False
     assert result.confidence == "low"
+
+def test_location_outside():
+
+    result = extract_narrative_location(
+        make_document(
+            "A road accident occurred outside Example School."
+        )
+    )
+
+    assert result.value == "Example School"
+
+
+def test_location_opposite():
+
+    result = extract_narrative_location(
+        make_document(
+            "A road accident happened opposite Sample Hospital."
+        )
+    )
+
+    assert result.value == "Sample Hospital"
+
+
+def test_location_in_front_of():
+
+    result = extract_narrative_location(
+        make_document(
+            "A road accident occurred in front of Example Bank."
+        )
+    )
+
+    assert result.value == "Example Bank"
+
+
+def test_location_beside():
+
+    result = extract_narrative_location(
+        make_document(
+            "A road accident happened beside Sample Park."
+        )
+    )
+
+    assert result.value == "Sample Park"
+
+
+def test_hindi_location_outside():
+
+    result = extract_narrative_location(
+        make_document(
+            "सड़क दुर्घटना उदाहरण विद्यालय के बाहर हुई।"
+        )
+    )
+
+    assert result.value == "उदाहरण विद्यालय"
+
+
+def test_hindi_location_in_front():
+
+    result = extract_narrative_location(
+        make_document(
+            "सड़क दुर्घटना उदाहरण बैंक के सामने हुई।"
+        )
+    )
+
+    assert result.value == "उदाहरण बैंक"
