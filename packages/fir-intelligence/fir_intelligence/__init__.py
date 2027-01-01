@@ -20,6 +20,19 @@ from .classifier import (
     classify_fir
 )
 
+from .accident_models import (
+    AccidentRecord,
+    ExtractedField,
+    SourceEvidence
+)
+
+from .extractor import extract_accident_record
+
+from .evidence import (
+    find_evidence,
+    evidence_exists
+)
+
 
 __all__ = [
     "ExtractedDocument",
@@ -33,5 +46,11 @@ __all__ = [
     "detect_language",
     "split_sentences",
     "ClassificationResult",
-    "classify_fir"
+    "classify_fir",
+    "AccidentRecord",
+    "ExtractedField",
+    "SourceEvidence",
+    "extract_accident_record",
+    "find_evidence",
+    "evidence_exists"
 ]
