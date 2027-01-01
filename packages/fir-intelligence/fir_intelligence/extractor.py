@@ -2,6 +2,10 @@ import re
 from datetime import datetime
 from .casualty_extractor import extract_casualty_fields
 from .models import ExtractedDocument
+from .narrative_extractor import (
+    extract_narrative_location,
+    extract_narrative_vehicles
+)
 
 from .accident_models import (
     AccidentRecord,
@@ -346,5 +350,17 @@ def extract_accident_record(
 
     for field_name, field in casualty_fields.items():
         setattr(record, field_name, field)
+
+    if record.accident_location.value is None:
+
+        record.accident_location = (
+            extract_narrative_location(document)
+        )
+
+    if record.vehicle_types.value is None:
+
+        record.vehicle_types = (
+            extract_narrative_vehicles(document)
+        )
 
     return record

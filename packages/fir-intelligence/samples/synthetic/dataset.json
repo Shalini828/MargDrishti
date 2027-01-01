@@ -1,0 +1,84 @@
+[
+  {
+    "id": "SYN-001",
+    "synthetic": true,
+    "language": "en",
+    "text": "Synthetic road accident report.\nFIR Number: 101/2026\nPolice Station: Example Central\nAccident Date: 15/12/2026\nAccident Time: 14:30\nAccident Location: Example Road\nVehicles Involved: Car and Truck\nVictim Age: 32\nVictim Gender: Female\nAccident Severity: Minor\nDeaths: 0\nInjuries: 1",
+    "expected_category": "road_accident",
+    "expected": {
+      "fir_number": "101/2026",
+      "police_station": "Example Central",
+      "accident_date": "2026-12-15",
+      "accident_time": "14:30",
+      "accident_location": "Example Road",
+      "vehicle_types": ["car", "truck"],
+      "victim_age": 32,
+      "victim_gender": "female",
+      "severity": "minor",
+      "deaths": 0,
+      "injuries": 1
+    }
+  },
+  {
+    "id": "SYN-002",
+    "synthetic": true,
+    "language": "hi",
+    "text": "काल्पनिक सड़क दुर्घटना रिपोर्ट।\nएफआईआर संख्या: १०२/२०२६\nदुर्घटना स्थल: उदाहरण मार्ग\nशामिल वाहन: बस और कार\nपीड़ित की आयु: ३५\nपीड़ित का लिंग: पुरुष\nघायलों की संख्या: १",
+    "expected_category": "road_accident",
+    "expected": {
+      "fir_number": "102/2026",
+      "accident_location": "उदाहरण मार्ग",
+      "vehicle_types": ["bus", "car"],
+      "victim_age": 35,
+      "victim_gender": "male",
+      "injuries": 1
+    }
+  },
+  {
+    "id": "SYN-003",
+    "synthetic": true,
+    "language": "en",
+    "text": "Synthetic report concerning a mobile phone theft.",
+    "expected_category": "non_accident",
+    "expected": {
+      "accident_location": null,
+      "vehicle_types": null
+    }
+  },
+  {
+    "id": "SYN-004",
+    "synthetic": true,
+    "language": "en",
+    "text": "Road accident reported.\nFIR Number: 104/2026\nAccident Location: Sample Junction",
+    "expected_category": "road_accident",
+    "expected": {
+      "fir_number": "104/2026",
+      "accident_location": "Sample Junction",
+      "accident_date": null,
+      "victim_age": null,
+      "injuries": null
+    }
+  },
+  {
+    "id": "SYN-005",
+    "synthetic": true,
+    "language": "en",
+    "text": "Road accident reported.\nVictim Age: 150\nInjuries: 2\nInjuries: 3",
+    "expected_category": "road_accident",
+    "expected": {
+      "victim_age": null,
+      "injuries": null
+    }
+  },
+  {
+    "id": "SYN-006",
+    "synthetic": true,
+    "language": "en",
+    "text": "A road accident occurred near Sample Market. A car and a bus were involved.",
+    "expected_category": "road_accident",
+    "expected": {
+      "accident_location": "Sample Market",
+      "vehicle_types": ["car", "bus"]
+    }
+  }
+]
