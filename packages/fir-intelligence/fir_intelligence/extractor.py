@@ -1,6 +1,6 @@
 import re
 from datetime import datetime
-
+from .casualty_extractor import extract_casualty_fields
 from .models import ExtractedDocument
 
 from .accident_models import (
@@ -341,5 +341,10 @@ def extract_accident_record(
     record.legal_sections = extract_legal_sections(
         document
     )
+
+    casualty_fields = extract_casualty_fields(document)
+
+    for field_name, field in casualty_fields.items():
+        setattr(record, field_name, field)
 
     return record
