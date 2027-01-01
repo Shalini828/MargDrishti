@@ -1,11 +1,24 @@
 from .models import ExtractedDocument, ExtractedPage
 from .pdf_extractor import extract_pdf
+
 from .ocr import (
     extract_image_text,
     extract_page_ocr,
     get_available_languages
 )
+
 from .pipeline import process_fir
+
+from .normalizer import (
+    normalize_text,
+    detect_language,
+    split_sentences
+)
+
+from .classifier import (
+    ClassificationResult,
+    classify_fir
+)
 
 
 __all__ = [
@@ -15,5 +28,10 @@ __all__ = [
     "extract_image_text",
     "extract_page_ocr",
     "get_available_languages",
-    "process_fir"
+    "process_fir",
+    "normalize_text",
+    "detect_language",
+    "split_sentences",
+    "ClassificationResult",
+    "classify_fir"
 ]
