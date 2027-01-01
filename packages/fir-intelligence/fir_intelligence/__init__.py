@@ -167,3 +167,21 @@ from .gemini_client import GeminiLLMClient
 __all__ += [
     "GeminiLLMClient"
 ]
+
+from .verification import (
+    VerificationChange,
+    VerificationResult,
+    review_field,
+    get_unverified_fields,
+    approve_record,
+    reject_record
+)
+
+__all__ += [
+    "VerificationChange",
+    "VerificationResult",
+    "review_field",
+    "get_unverified_fields",
+    "approve_record",
+    "reject_record"
+]
