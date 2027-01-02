@@ -32,7 +32,12 @@ def extract_pdf(
     warnings = []
 
     try:
-        document = pymupdf.open(path)
+        pdf_bytes = path.read_bytes()
+
+        document = pymupdf.open(
+            stream=pdf_bytes,
+            filetype="pdf",
+        )
 
     except (pymupdf.FileDataError, RuntimeError) as exc:
         raise ValueError(
