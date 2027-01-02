@@ -177,6 +177,12 @@ from .verification import (
     reject_record
 )
 
+from .service import (
+    analyze_fir,
+    FIRProcessingResult,
+    ProcessingMetadata
+
+)
 __all__ += [
     "VerificationChange",
     "VerificationResult",
